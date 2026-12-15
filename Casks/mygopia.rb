@@ -1,6 +1,6 @@
 cask "mygopia" do
-  version "0.3.3"
-  sha256 "487652f996ab9dad3e8514e391a54bf2ff694a4f05b1ccecf3998271040250f4"
+  version "0.4.0"
+  sha256 "17e8b770107daaed543a56c464e5cf5dd80fdfe2552b5e765efd5c58c665fd98"
 
   url "https://github.com/EvensonCalder/mygopia/releases/download/v#{version}/mygopia-#{version}.dmg"
   name "Mygopia"
@@ -16,6 +16,7 @@ cask "mygopia" do
   depends_on macos: :monterey
 
   app "Mygopia.app"
+  binary "#{appdir}/Mygopia.app/Contents/MacOS/Mygopia", target: "mygopia"
 
   zap trash: [
     "~/Library/Application Support/io.github.evensoncalder.mygopia",
