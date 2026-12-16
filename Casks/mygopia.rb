@@ -1,6 +1,6 @@
 cask "mygopia" do
-  version "0.4.0"
-  sha256 "17e8b770107daaed543a56c464e5cf5dd80fdfe2552b5e765efd5c58c665fd98"
+  version "0.4.1"
+  sha256 "04c54319c69c04e9cf2c165297e17012ea58cf5f9f52eda32630472ae6a325d1"
 
   url "https://github.com/EvensonCalder/mygopia/releases/download/v#{version}/mygopia-#{version}.dmg"
   name "Mygopia"
